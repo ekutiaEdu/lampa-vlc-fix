@@ -22,12 +22,12 @@ Nothing is intercepted until you choose the VLC entry. Menu texts follow the Lam
 In Lampa open **Settings -> Extensions**, add a plugin and enter:
 
 ```
-https://cdn.jsdelivr.net/gh/ekutiaEdu/lampa-vlc-fix@v1.0.0/vlc-fix.js
+https://ekutiaedu.github.io/lampa-vlc-fix/vlc-fix.js
 ```
 
 Restart Lampa. Set the player to **External** in the Lampa player settings.
 
-The `raw.githubusercontent.com` link does not work for plugins: it is served as plain text and the browser refuses to run it as a script.
+The file is served by GitHub Pages and follows the `main` branch. For a pinned version use `https://cdn.jsdelivr.net/gh/ekutiaEdu/lampa-vlc-fix@v1.0.0/vlc-fix.js`. The `raw.githubusercontent.com` link does not work for plugins: it is served as plain text and the browser refuses to run it as a script.
 
 ## Limits
 
